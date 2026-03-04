@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Luxury Events</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="events.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins, sans-serif;
+  scroll-behavior:smooth;
+}
+
+
+
+body{
+  background:#0f0f0f;
+  color:white;
+  <!--backgriund-image:url("download.jpg");
+
+  background-size: cover;        /* full screen cover */
+  background-repeat: no-repeat;  /* no repeat */
+  background-position: center;   /* center image */
+  height: 100vh;
+  margin: 0;-->
+}
+
+/* ================= TOP BAR ================= */
+.topbar{
+  background:#111;
+  color:white;
+  padding:6px 60px;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  font-size:14px;
+}
+
+.topbar a{
+  color:#ff4da6;
+  margin-left:20px;
+  text-decoration:none;
+  font-size:18px;
+}
+
+
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:30px;
+  width:100%;
+  background:#000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  z-index:1000;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  font-size:22px;
+  font-weight:700;
+  color:#ff4da6;
+}
+
+.logo img{
+  width:40px;
+  margin-right:10px;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin-left:30px;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition:.3s;
+}
+
+nav ul li a:hover
+{
+  color:#ff4da6;
+}
+
+
+/* SLIDER */
+.slider{
+  margin-top:70px;
+  height:90vh;
+  position:relative;
+  overflow:hidden;
+}
+
+.slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  transition:1s;
+}
+
+.slide.active{
+  opacity:1;
+}
+
+.overlay{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:40px;
+  font-weight:bold;
+  background:rgba(0,0,0,0.5);
+  padding:20px 40px;
+  border-radius:10px;
+}
+
+/* SECTIONS */
+section{
+  padding:80px 8%;
+  text-align:center;
+}
+
+h2{
+  margin-bottom:40px;
+  color:#ff4da6;
+}
+
+/* SERVICES */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#1c1c1c;
+  padding:20px;
+  border-radius:12px;
+  transition:.3s;
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+<!--/* REVIEWS */
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:none;
+  border-radius:6px;
+}-->
+
+button{
+  background:#ff4da6;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* CONTACT */
+.contact-info p{
+  margin:8px 0;
+}
+
+footer{
+  background:#000;
+  color:gray;
+  padding:20px;
+  text-align:center;
+}
+
+/* Button style */
+<!--.ticket-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ticket-btn:hover {
+  background: #e60000;
+}
+
+/* Popup background */
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* Popup box */
+.popup-content {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 15% auto;
+  position: relative;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  font-size: 25px;
+  cursor: pointer;
+}-->
+
+
+</style>
+</head>
+
+<!--https://cdn-icons-png.flaticon.com/512/747/747376.png-->
+
+<!--java script-->
+<!--<script>
+const btn = document.getElementById("ticketBtn");
+const popup = document.getElementById("ticketPopup");
+const close = document.getElementById("closePopup");
+
+btn.onclick = () => popup.style.display = "block";
+close.onclick = () => popup.style.display = "none";
+
+window.onclick = (e) => {
+  if (e.target == popup) popup.style.display = "none";
+};
+</script>-->
+
+<!--java script up to this-->
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<div class="topbar">
+  📞 +91 83085 02291
+  <a href="https://instagram.com/yourusername" target="_blank">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="logo image.jpeg">
+    Nexuss Events
+  </div>
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#reviews">Up Coming</a></li>
+
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+</nav>
+
+
+<!-- SLIDER -->
+<div class="slider">
+  <div class="slide active" style="background-image:url('garba event.webp')"></div>
+
+  <!-- 1<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1511578314322-379afb476865')"></div>-->
+
+  <div class="slide" style="background-image:url('holi event.webp')"></div>
+
+  <!-- 2<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678')"></div>-->
+
+  <div class="slide" style="background-image:url('wedding event.jpeg')"></div>
+
+  <!--<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a')"></div>-->
+
+  <!-- 4<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485')"></div>-->
+
+  <div class="slide" style="background-image:url('concert event.jpeg')"></div>
+
+
+
+  <div class="overlay">We Create Luxury & Memorable Events</div>
+</div>
+
+
+<!-- SERVICES -->
+<section id="about">
+<h2>Our Services</h2>
+<div class="grid">
+  <div class="card"><img src="wedding.webp">Wedding Planning</div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">Corporate Events</div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622">Birthday Parties</div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">Concert Shows</div>
+</div>
+</section>
+
+
+<!-- REVIEWS -->
+<!--<section id="reviews">
+<h2>Write a Review</h2>
+<input placeholder="Your Name">
+<textarea rows="4" placeholder="Your Review"></textarea>
+<button>Submit Review</button>
+</section>-->
+
+<!--events-->
+<section class="featured-events">
+  <h4 class="sub-title">Upcoming Event</h4>
+  <h2 class="main-title">Featured Events</h2>
+
+  <div class="events-grid">
+
+    <!-- Card 1 -->
+    <div class="event-card">
+      <img src="holi event.jpeg" alt="">
+      <div class="event-info">
+        <h3>Holi Event</h3>
+        <p class="date">Tue, 03 March 2026
+       Price:750 ❌ 650 ✅ </p>
+        <div class="bottom">
+          <span>Venue: <b>Kharadi and Orchid</b></span>
+         <button><a" ">BUY NOW</a></button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="event-card">
+      <img src="coming soon.jpeg" alt="">
+      <div class="event-info">
+        <h3>COMING SOON...</h3>
+        <p class="date">Not Schedule</p>
+        <div class="bottom">
+          <span>Organized By <b>Nexuss Event</b></span>
+          <button>BUY NOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="event-card">
+      <img src="coming soon.jpeg" alt="">
+      <div class="event-info">
+        <h3>COMING SOON...</h3>
+        <p class="date">Not Schedule</p>
+        <div class="bottom">
+          <span>Organized By <b>Nexuss Event</b></span>
+          <button>BUY NOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more cards same way -->
+
+  </div>
+</section>
+
+
+<!-- REVIEWS -->
+<section id="reviews">
+<h2>Write a Review</h2>
+<input placeholder="Your Name">
+<textarea rows="4" placeholder="Your Review"></textarea>
+<button>Submit Review</button>
+</section>
+
+
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact-info">
+  <p>📞 +91 83085 02291</p>
+  <p>📩 nexussevents6@gmail.com
+  <!--<p>📍 Mumbai, Maharashtra</p>-->
+  <p><a href=" https://www.instagram.com/nexuss.events?igsh=dnV1c29ncnBnYjl4  "><img src="instagram logo.jpeg" width="25px" height="25px">Instagram</a><p/>
+  
+  <!--<p>🌐 Instagram | Facebook | WhatsApp</p>-->
+</div>
+</section>
+
+
+<footer>
+© 2026 Nexuss Events | All Rights Reserved
+</footer>
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+setInterval(()=>{
+  slides[index].classList.remove("active");
+  index=(index+1)%slides.length;
+  slides[index].classList.add("active");
+},3000);
+</script>
+
+</body>
+</html>
