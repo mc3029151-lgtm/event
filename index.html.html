@@ -248,6 +248,59 @@ footer{
   cursor: pointer;
 }-->
 
+  <!--buy now button-->
+
+
+  /* Instead of styling body, target your container */
+  #main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* ensures vertical centering */
+    background-color: #111; /* optional */
+  }
+
+  .buy-now-btn {
+    position: relative;
+    padding: 6px 20px;
+    font-size: 10px;
+    font-weight: bold;
+    color: black;
+    background-color: white;
+    border: 1px solid transparent;
+    border-radius: 8px 8px 4px 4px;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .buy-now-btn::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    bottom: -1px;
+    border-radius: 8px 8px 4px 4px;
+    background: conic-gradient(
+      red, orange, yellow, green, blue, indigo, violet, red
+    );
+    z-index: -1;
+    animation: rotate 2s linear infinite;
+  }
+
+  .buy-now-btn span {
+    position: relative;
+    z-index: 1;
+  }
+
+  @keyframes rotate {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+  }
+
+<!till now buy now button-->
+
 
 </style>
 </head>
@@ -275,7 +328,9 @@ window.onclick = (e) => {
 <!-- ================= TOP BAR ================= -->
 <div class="topbar">
   📞 +91 83085 02291
-  <a href="https://instagram.com/yourusername" target="_blank">
+  <p><a href=" https://web.whatsapp.com/  "><img src="whatsapp logo.png" width="25px" height="25px"></a><p/>
+<p><a href=" https://www.instagram.com/eclipse.exic?igsh=dnV1c29ncnBnYjl4  "><img src="instagram logo.jpeg" width="25px" height="25px"></a><p/>
+<a href="https://instagram.com/yourusername" target="_blank">
     <i class="fa-brands fa-instagram"></i>
   </a>
 </div>
@@ -283,7 +338,7 @@ window.onclick = (e) => {
 <!-- NAVBAR -->
 <nav>
   <div class="logo">
-    <img src="logo image.jpeg">
+    <img src="new logo.jpeg">
     Eclipse Events
   </div>
 
@@ -294,6 +349,16 @@ window.onclick = (e) => {
 
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#contact">Contact Us</a></li>
+    <li><a href="#Gallary">Gallary</a></li>
+<!--buy now button part-->
+    <div id="main-content">
+  <button class="buy-now-btn">
+    <span>Buy Now</span>
+  </button>
+</div>
+
+<!--buy now button part till-->
+    
   </ul>
 </nav>
 
@@ -410,10 +475,11 @@ window.onclick = (e) => {
 <section id="contact">
 <h2>Contact Us</h2>
 <div class="contact-info">
-  <p>📞 +91 83085 02291</p>
+  <p>📞 +91 83085 02291/ +91 94229 03381</p>
   <p>📩 nexussevents6@gmail.com
   <!--<p>📍 Mumbai, Maharashtra</p>-->
-  <p><a href=" https://www.instagram.com/nexuss.events?igsh=dnV1c29ncnBnYjl4  "><img src="instagram logo.jpeg" width="25px" height="25px">Instagram</a><p/>
+ <p><a href=" https://www.instagram.com/eclipse.exic?igsh=dnV1c29ncnBnYjl4  "><img src="instagram logo.jpeg" width="25px" height="25px">Instagram</a><p/>
+  <p><a href=" https://web.whatsapp.com/  "><img src="whatsapp logo.png" width="25px" height="25px">Whapsapp</a><p/>
   
   <!--<p>🌐 Instagram | Facebook | WhatsApp</p>-->
 </div>
@@ -439,3 +505,4 @@ setInterval(()=>{
 </body>
 
 </html>
+
