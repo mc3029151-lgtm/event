@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Gallery</title>
+    <style>
+        /* General body styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000; /* Black background */
+            color: #fff; 
+        }
+
+        /* Page header */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #111;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+            color: #ff4da6; /* Gold accent #FFD700*/<!--colour change-->
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ccc;
+        }
+
+        /* Gallery grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 2px solid #ff4da6;<!--colour change-->
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ff4da6;<!--colour change-->
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #111;
+            color: #ccc;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .gallery img {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Eclipse Events</h1>
+<img src="new logo.jpeg" alt="new logo">
+
+        <p style="color:#FFD700;"><b>Transforming Your Vision Into Unforgettable Experiences</b></p>
+    </header>
+
+    <section class="gallery">
+        <img src="https://source.unsplash.com/600x400/?wedding,event" alt="Event 1">
+        <img src="https://source.unsplash.com/600x400/?party,event" alt="Event 2">
+        <img src="https://source.unsplash.com/600x400/?conference,event" alt="Event 3">
+        <img src="concert event.jpeg" alt="Event 4">
+        <img src="https://source.unsplash.com/600x400/?birthday,event" alt="Event 5">
+        <img src="https://source.unsplash.com/600x400/?festival,event" alt="Event 6">
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eclipse Events. All rights reserved.</p>
+        <p>
+            <a href="#">Facebook</a> |
+            <a href="https://www.instagram.com/eclipse.exic?igsh=dnV1c29ncnBnYjl4">Instagram</a> |
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+
+</body>
+</html>
